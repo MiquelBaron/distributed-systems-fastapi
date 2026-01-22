@@ -1,1 +1,22 @@
-venv
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Build / dist
+dist/
+.build/
+.dist/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
